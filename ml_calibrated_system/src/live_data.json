@@ -1,0 +1,24 @@
+{
+  "timestamp": 1776044770.215936,
+  "raw_values": {
+    "raw_analog": 0,
+    "temperature": 19.0,
+    "humidity": 59.0,
+    "resistance": 50000.0
+  },
+  "calibrated_level": 0,
+  "correction_delta": 0,
+  "raw_estimated_level": 0,
+  "source_switches": {
+    "switch1": true,
+    "switch2": false,
+    "switch3": false,
+    "sensors": {
+      "humidity": 59.0,
+      "temperature": 19.0,
+      "water_level": 0,
+      "resistance": null,
+      "last_update": "2026-04-13T04:46:09.434773"
+    }
+  }
+}
